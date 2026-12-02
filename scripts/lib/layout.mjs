@@ -10,7 +10,7 @@ function rebase(ctx, text, kind) {
 }
 
 /**
- * page: { lang, route, base, title, description, active, body, schema?, markdown?, peer? }
+ * page: { lang, route, base, title, documentTitle?, description, active, body, schema?, markdown?, peer? }
  *   base    English route; the other language's page is localize(base)
  *   active  id of the nav item to highlight (see content/site.json)
  *   peer    override for the language switch target (null hides it)
@@ -19,6 +19,7 @@ export function renderDocument(ctx, page) {
   const v = ctx.view(page.lang);
   const { p, t, r, zh } = v;
   const { route } = page;
+  const documentTitle = page.documentTitle ?? `${page.title} · ${p.shortName}`;
   const peer = page.peer !== undefined ? page.peer : localize(page.base, v.other);
   const description = page.description ?? p.bio;
   const person = {
@@ -36,7 +37,7 @@ export function renderDocument(ctx, page) {
   const entity = page.schema ?? {
     "@type": "WebPage",
     "@id": ctx.url(route),
-    name: page.title,
+    name: page.documentTitle ?? page.title,
     about: { "@id": ctx.url("/#person") },
     dateModified: ctx.updated,
   };
@@ -53,9 +54,9 @@ export function renderDocument(ctx, page) {
 
   const document = html`<!doctype html>
 <html lang="${v.htmlLang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${page.title} · ${p.shortName}</title><meta name="description" content="${description}">
+<title>${documentTitle}</title><meta name="description" content="${description}">
 <meta name="theme-color" content="#f8f7f3"><link rel="canonical" href="${ctx.url(route)}">
-<meta property="og:title" content="${page.title} · ${p.shortName}"><meta property="og:description" content="${description}"><meta property="og:type" content="website"><meta property="og:url" content="${ctx.url(route)}">
+<meta property="og:title" content="${documentTitle}"><meta property="og:description" content="${description}"><meta property="og:type" content="website"><meta property="og:url" content="${ctx.url(route)}">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 ${peer ? html`<link rel="alternate" hreflang="${HTML_LANG[v.other]}" href="${ctx.url(peer)}"><link rel="alternate" hreflang="${v.htmlLang}" href="${ctx.url(route)}">` : ""}
 <link rel="alternate" type="application/json" href="/profile.json" title="Structured profile">${markdownLink}

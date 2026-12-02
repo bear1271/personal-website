@@ -20,7 +20,15 @@ function home(v) {
     `## ${t("home.contact")}\n${p.email}`,
     mdNav(v),
   );
-  return v.page({ base: "/", title: t("home.title"), active: "home", body, md, description: p.bio });
+  return v.page({
+    base: "/",
+    title: t("nav.home"),
+    documentTitle: t("home.documentTitle", { name: p.shortName }),
+    active: "home",
+    body,
+    md,
+    description: p.bio,
+  });
 }
 
 export const homePages = (ctx) => LANGS.map((lang) => home(ctx.view(lang)));

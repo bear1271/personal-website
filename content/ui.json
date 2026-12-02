@@ -31,7 +31,7 @@
     "agents": { "en": "For agents", "zh": "站点资料" }
   },
   "home": {
-    "title": { "en": "Political economy & applied mathematics", "zh": "首页" },
+    "documentTitle": { "en": "{name} | Political Economy", "zh": "首页 · {name}" },
     "explore": { "en": "Explore research", "zh": "研究方向" },
     "about": { "en": "About & CV", "zh": "关于我与简历" },
     "email": { "en": "Email", "zh": "联系" },
