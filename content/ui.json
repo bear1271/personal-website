@@ -133,9 +133,9 @@
     "boardMeta": { "en": "Chess · Xiangqi · Gomoku", "zh": "国际象棋 · 象棋 · 五子棋" },
     "boardDetail": { "en": "Play chess, xiangqi or gomoku against an AI at seven difficulty levels, from a novice that hangs pieces to full-strength Stockfish. The xiangqi and gomoku engines are written from scratch; the chess AI is Stockfish compiled to WebAssembly.", "zh": "和 AI 下国际象棋、象棋或五子棋，七档难度，从会丢子的新手到全力的 Stockfish。象棋和五子棋的 AI 是从头写的，国际象棋的 AI 是编译成 WebAssembly 的 Stockfish。" },
     "play": { "en": "Play", "zh": "开始玩" },
-    "boardUrl": { "en": "https://bear1271.github.io/board-games/?lang=en", "zh": "https://bear1271.github.io/board-games/?lang=zh" },
+    "boardUrl": { "en": "https://bear1271.github.io/game-board-games/?lang=en", "zh": "https://bear1271.github.io/game-board-games/?lang=zh" },
     "source": { "en": "Source code", "zh": "源代码" },
-    "sourceUrl": { "en": "https://github.com/bear1271/board-games", "zh": "https://github.com/bear1271/board-games" }
+    "sourceUrl": { "en": "https://github.com/bear1271/game-board-games", "zh": "https://github.com/bear1271/game-board-games" }
   },
   "copyright": {
     "legalCode": { "en": "Legal code", "zh": "法律文本" },
