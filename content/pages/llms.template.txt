@@ -10,10 +10,13 @@ In-progress items are PhD-level course papers, listed below with their current s
 - [About and CV]({url:/about/index.md}): Biography, education, selected course work and contact.
 - [Structured profile]({url:/profile.json}): Public identity and interests.
 
-## In progress
+## Research in progress
 {inProgress}
 
-## Previous course research
+## Research software and archival work
+{additionalProjects}
+
+## Earlier course research
 {courseResearch}
 - [Research metadata]({url:/research.json}): Project types, dates and availability.
 

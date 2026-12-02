@@ -41,6 +41,7 @@ styles = {
     'name': ParagraphStyle('name', fontName='Times-Roman', fontSize=29, leading=34, textColor=ink, spaceAfter=9),
     'body': ParagraphStyle('body', fontName='Helvetica', fontSize=10, leading=15, textColor=ink, spaceAfter=8),
     'small': ParagraphStyle('small', fontName='Helvetica', fontSize=8.5, leading=13, textColor=muted, spaceAfter=8),
+    'list': ParagraphStyle('list', fontName='Helvetica', fontSize=8.5, leading=12, textColor=muted, spaceAfter=4),
     'section': ParagraphStyle('section', fontName='Times-Roman', fontSize=17, leading=21, textColor=green, spaceBefore=19, spaceAfter=9),
     'title': ParagraphStyle('title', fontName='Helvetica-Bold', fontSize=10, leading=15, textColor=ink, spaceAfter=5),
 }
@@ -56,6 +57,8 @@ def para(text, style='body'):
 
 def pending(project):
     """What is still open on an in-progress paper, derived from the data (same wording as the site)."""
+    if project.get('progress'):
+        return ''
     clauses = [ui['projects'][key] for key, field in (('statusTopic', 'topic'), ('statusMentor', 'mentor'), ('statusAbstract', 'abstract')) if project[field] is None]
     if not clauses:
         return ''
@@ -75,22 +78,30 @@ story = [para(p['name'], 'name'), para(f'{p["institutionShort"]} | {p["email"]}'
          para('Academic training', 'section'), para(p['training']['summary']),
          para(f'In progress - {in_progress_terms}', 'title')]
 for course in p['training']['inProgress']:
-    story += [para(f'{course["code"]}: {course["title"]}', 'small')]
+    story += [para(f'{course["code"]}: {course["title"]}', 'list')]
 story += [Spacer(1, 9), para('Selected completed coursework', 'title')]
 for course in p['training']['completed']:
-    story += [para(f'{course["code"]}: {course["title"]} ({course["term"]})', 'small')]
-story += [PageBreak(), para(p['name'], 'name'), para('Course research', 'small'),
-          HRFlowable(width='100%', thickness=.7, color=green), para('Course papers in progress', 'section')]
+    story += [para(f'{course["code"]}: {course["title"]} ({course["term"]})', 'list')]
+story += [para('Leadership and editorial service', 'section')]
+for entry in p['experience']:
+    story += [para(f'{entry["organization"]} | {entry["role"]} | {entry["period"]}', 'list')]
+story += [PageBreak(), para(p['name'], 'name'), para('Research', 'small'),
+          HRFlowable(width='100%', thickness=.7, color=green), para(ui['research']['inProgress'], 'section')]
 for project in p['ongoingProjects']:
-    story += [KeepTogether([para(project['title'], 'title'), para(f'{project["period"]} | {project["type"]}', 'small'),
-                            para(f'{project["courseCode"]}: {project["courseTitle"]}'),
-                            para(pending(project), 'small'), Spacer(1, 7)])]
-story += [para('Previous course research', 'section')]
+    record = [para(project['title'], 'title'), para(f'{project["period"]} | {project["type"]}', 'small'),
+              para(f'{project["courseCode"]}: {project["courseTitle"]}', 'small'),
+              para(project['description']), para(project['status'], 'small')]
+    open_items = pending(project)
+    if open_items:
+        record.append(para(open_items, 'small'))
+    story += [KeepTogether(record)]
+story += [para(ui['research']['software'] + ' and ' + ui['research']['archival'].lower(), 'section')]
+for project in [*p['researchSoftware'], *p['archivalWork']]:
+    story += [para(f'{project["title"]} | {project["status"]}', 'list')]
+story += [para(ui['research']['selected'], 'section')]
 for project in p['projects']:
     story += [para(project['title'], 'title'), para(f'{project["period"]} | {project["type"]}', 'small'),
               para(project['description']), para(f'{project["context"]}. Instructor: {project["instructor"]}.', 'small'), Spacer(1, 7)]
-story += [Spacer(1, 12), HRFlowable(width='100%', thickness=.4, color=colors.HexColor('#d7dcd2')), Spacer(1, 10),
-          para(f'Updated {p["updated"]}. Course papers are not listed as publications.', 'small')]
 
 
 def footer(canvas, document):

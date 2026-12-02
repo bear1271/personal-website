@@ -177,8 +177,9 @@ for (const lang of ["en", "zh"]) {
     const html = pages.get(`${prefix}/research/${x.id}/`) ?? "";
     check(html.includes(x.publicationStatus), `${prefix}/research/${x.id}/: publication status not shown`);
     check(x.topic == null ? html.includes(t("projects.notDetermined")) : html.includes(x.topic), `${prefix}/research/${x.id}/: topic text does not match content (topic ${x.topic == null ? "is null" : "is set"})`);
-    check(x.mentor == null ? html.includes(t("projects.notConfirmed")) : html.includes(x.mentor), `${prefix}/research/${x.id}/: mentor text does not match content`);
-    check(x.abstract == null ? html.includes(t("projects.abstractSoonSentence")) : !html.includes(t("projects.abstractSoonSentence")), `${prefix}/research/${x.id}/: abstract notice does not match content`);
+    if (x.progress) check(html.includes(t("projects.currentWork")), `${prefix}/research/${x.id}/: missing progress section`);
+    if (x.mentor != null || !x.progress) check(html.includes(x.mentor ?? t("projects.notConfirmed")), `${prefix}/research/${x.id}/: mentor text does not match content`);
+    check(html.includes(t("projects.abstractSoonSentence")) === (!x.progress && x.abstract == null), `${prefix}/research/${x.id}/: abstract notice does not match content`);
   }
   for (const x of view.projects) {
     const html = pages.get(`${prefix}/research/${x.id}/`) ?? "";

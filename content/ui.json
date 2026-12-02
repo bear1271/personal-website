@@ -35,31 +35,26 @@
     "explore": { "en": "Explore research", "zh": "研究方向" },
     "about": { "en": "About & CV", "zh": "关于我与简历" },
     "email": { "en": "Email", "zh": "联系" },
-    "inProgress": { "en": "In progress", "zh": "正在进行" },
+    "inProgress": { "en": "Current research", "zh": "当前研究" },
     "allResearch": { "en": "All research", "zh": "查看研究" },
-    "interests": { "en": "Current interests", "zh": "目前关注" },
-    "notes": { "en": "Reading notes", "zh": "阅读笔记" },
-    "contactHeading": { "en": "Start a conversation.", "zh": "欢迎交流" },
+    "contactHeading": { "en": "Contact", "zh": "联系" },
     "contact": { "en": "Contact", "zh": "联系" },
     "lens": {
-      "label": { "en": "Current lines of inquiry", "zh": "目前的研究问题" },
-      "title": { "en": "Current questions", "zh": "目前的问题" },
-      "first": { "en": "What can an institution make possible?", "zh": "制度如何形成生产能力？" },
-      "second": { "en": "How does it shape what people think made that possible?", "zh": "人们又如何理解这种能力的来源？" },
-      "captionA": { "en": "Productive capacity", "zh": "生产能力" },
-      "captionB": { "en": "Interpretive capacity", "zh": "解释能力" }
+      "title": { "en": "Research agenda", "zh": "长期研究议程" }
     }
   },
   "research": {
     "eyebrow": { "en": "Questions, contexts & work", "zh": "问题、情境与研究" },
-    "inProgress": { "en": "In progress", "zh": "正在进行的课程论文" },
-    "selected": { "en": "Selected course research", "zh": "此前的课程研究" },
+    "inProgress": { "en": "Research in progress", "zh": "正在进行的研究" },
+    "selected": { "en": "Earlier course research", "zh": "此前的课程研究" },
     "courseNote": { "en": "These entries describe course research. Full manuscripts are not included in this edition.", "zh": "以上条目为课程研究，本版本未收录论文全文。" },
     "questions": { "en": "Questions", "zh": "问题" },
     "mdNote": { "en": "These entries are not presented as peer-reviewed publications.", "zh": "这些条目不作为经过同行评审的出版物呈现。" },
     "back": { "en": "Research", "zh": "研究" },
     "readMd": { "en": "Read as Markdown", "zh": "以 Markdown 阅读" },
-    "metadata": { "en": "Research metadata", "zh": "研究元数据" }
+    "metadata": { "en": "Research metadata", "zh": "研究元数据" },
+    "software": { "en": "Research software", "zh": "研究软件" },
+    "archival": { "en": "Archival work", "zh": "档案整理" }
   },
   "projects": {
     "inProgress": { "en": "In progress", "zh": "进行中" },
@@ -86,7 +81,8 @@
     "instructor": { "en": "Instructor", "zh": "任课教师" },
     "question": { "en": "The question", "zh": "研究问题" },
     "scope": { "en": "Scope", "zh": "范围" },
-    "aboutSummary": { "en": "About this summary", "zh": "关于本摘要" }
+    "aboutSummary": { "en": "About this summary", "zh": "关于本摘要" },
+    "currentWork": { "en": "Current work", "zh": "当前工作" }
   },
   "about": {
     "title": { "en": "About & CV", "zh": "关于我与简历" },
@@ -99,7 +95,7 @@
     "training": { "en": "Academic training", "zh": "学术训练" },
     "inProgressTerm": { "en": "In progress · {term}", "zh": "正在进行 · {term}" },
     "completed": { "en": "Selected completed coursework", "zh": "已修课程（节选）" },
-    "papersInProgress": { "en": "Course papers in progress", "zh": "正在进行的课程论文" },
+    "papersInProgress": { "en": "Research in progress", "zh": "正在进行的研究" },
     "fineprint": { "en": "The CV includes selected academic training, course papers in development, and previous course research.", "zh": "以上均为课程研究，网站仅提供项目摘要。" },
     "glance": { "en": "At a glance", "zh": "简介" },
     "contact": { "en": "Contact", "zh": "联系" },

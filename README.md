@@ -42,7 +42,7 @@ See [docs/site-architecture.md](docs/site-architecture.md) for the full picture.
 
 `AGENTS.md` is the repository’s working agreement for people and coding agents. It defines the source-of-truth files, generated-output rules, privacy boundaries, deployment contract, and required checks. Read it before making site changes.
 
-The status of in-progress work comes from `content/profile.json`: while a paper’s `topic`, `mentor` or `abstract` is `null`, the pages, Markdown files, `llms.txt` and the CV say it is not yet determined, and setting the field removes that wording. Update the record’s own `status`, `description` and `availability` text at the same time; `npm run check` fails if they still claim something is pending. Earlier research is labeled as coursework and is not presented as publication.
+The status of in-progress work comes from `content/profile.json`. A project with a `progress` summary can describe current work before a manuscript abstract is available. Projects without such a summary show the applicable pending fields. Course research, research software and archival work have separate entries.
 
 Only public website content belongs in this repository. Do not add private CV sources, application records, internal notes, or personal identifiers.
 

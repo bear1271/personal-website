@@ -21,7 +21,7 @@ export async function discoveryFiles(ctx, sitemapPages) {
     bio: p.bio,
     interests: p.interests,
     training: p.training,
-    exploratoryQuestion: p.workingHypothesis,
+    researchAgenda: p.researchLead,
     email: p.email,
     url: url("/"),
     cv: url("/cv.pdf"),
@@ -32,6 +32,8 @@ export async function discoveryFiles(ctx, sitemapPages) {
     schemaVersion: 1,
     updated: p.updated,
     ongoingProjects: p.ongoingProjects.map(withLinks),
+    researchSoftware: p.researchSoftware.map(x => ({ ...x, url: url(`/research/#${x.id}`) })),
+    archivalWork: p.archivalWork.map(x => ({ ...x, url: url(`/research/#${x.id}`) })),
     projects: p.projects.map(withLinks),
   };
 
@@ -42,7 +44,8 @@ export async function discoveryFiles(ctx, sitemapPages) {
     tagline: `${p.institutionShort} ${p.role.toLowerCase()} studying ${p.studies.join(" and ").toLowerCase()}.`,
     bio: p.bio,
     updated: p.updated,
-    inProgress: section(p.ongoingProjects, (x) => `${x.type}, ${x.period}. ${pendingSentence(v, x)}`.trim()),
+    inProgress: section(p.ongoingProjects, x => `${x.type}, ${x.period}. ${x.status}. ${pendingSentence(v, x)}`.trim()),
+    additionalProjects: [...p.researchSoftware, ...p.archivalWork].map(x => `- [${x.title}](${url(`/research/#${x.id}`)}): ${x.status}.`).join("\n"),
     courseResearch: section(p.projects, (x) => `${x.type}, ${x.period}. ${x.publicationStatus}. ${x.availability}`),
   };
   const llms = template

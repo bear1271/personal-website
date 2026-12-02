@@ -10,62 +10,57 @@
     { "en": "Applied Mathematics", "zh": "应用数学" }
   ],
   "email": "greenw@berkeley.edu",
-  "updated": "2026-11-13",
+  "updated": "2026-12-02",
   "portraitAlt": { "en": "Portrait of Green (Sirun) Wang", "zh": "王思润（Green Wang）的肖像" },
-  "bio": { "en": "I am an undergraduate at UC Berkeley studying political economy and applied mathematics. I study how institutions organize collective production and shape how people understand the sources of its success.", "zh": "加州大学伯克利分校本科生，主修政治经济与应用数学。关注制度如何组织共同生产，以及人们如何理解组织成果的来源。" },
-  "approach": { "en": "My current work explores two related questions: how institutions develop productive capacity, and how they shape people's interpretations of that capacity. I am especially interested in how people attribute contributions, judge whether a leader or organization is replaceable, and form beliefs about alternatives they cannot directly observe. I am learning to use formal models to make these mechanisms precise, while taking historical settings and the limits of each representation seriously. How institutions reshape people's standards of value remains a longer-term question.", "zh": "我围绕两个相关问题展开工作：制度如何形成生产能力，以及制度如何影响人们对这种能力的解释。\n\n我想弄清的是：人们如何归因不同个体的贡献；如何判断一位领导者、一个组织是否可被替代；以及，当替代方案无从直接观察时，信念从何而来。\n\n我用形式模型厘清机制，而将历史情境与模型表述的边界视为同样严肃的约束。\n\n再退一步，我想问的是：制度何时改变人们的价值尺度。" },
+  "bio": { "en": "I’m an undergraduate at UC Berkeley studying political economy and applied mathematics. My research interests are in formal and historical political economy.", "zh": "我在加州大学伯克利分校读本科，主修政治经济与应用数学，研究兴趣是形式政治经济学与历史政治经济学。" },
+  "approach": { "en": "I use formal models and historical evidence to study how institutions build the capacity to act and how that shifts political power. My current projects examine why intermediaries share expertise that gives them bargaining power, and what historical records can tell us about governments’ decisions to move from delegation to direct administration.", "zh": "我用形式模型和历史材料研究制度如何形成行动能力，以及这种能力的变化怎样影响权力分配。目前的研究关注中间人为什么愿意传授支撑其议价地位的专长，以及如何从档案中判断政府为什么从外包转向直接管理。" },
   "interests": [
-    { "en": "Political economy of institutions", "zh": "制度政治经济学" },
-    { "en": "Productive and interpretive capacity", "zh": "生产能力与解释能力" },
-    { "en": "Belief formation and formal theory", "zh": "信念形成与形式理论" }
+    { "en": "Formal political economy", "zh": "形式政治经济学" },
+    { "en": "Historical political economy", "zh": "历史政治经济学" },
+    { "en": "State capacity and delegation", "zh": "国家能力与委托" }
   ],
-  "researchLead": { "en": "How do institutions build productive capacity and shape how people understand it?", "zh": "制度如何形成生产能力，又如何影响人们对这种能力的理解？" },
-  "currentFocus": { "en": "Productive capacity, interpretive capacity, and beliefs about institutional alternatives.", "zh": "生产能力、解释能力，以及人们如何判断看不见的制度替代方案。" },
-  "contactNote": { "en": "I welcome conversations about institutions, belief formation, and formal political economy.", "zh": "欢迎就制度、信念形成与形式政治经济学交流。" },
-  "workingHypothesis": {
-    "title": "Monetary valuation and preferences",
-    "status": "Exploratory interest; not a finding or a confirmed course-paper topic",
-    "question": "Can expressing different forms of value in monetary terms change what people come to value?",
-    "note": "I would like to explore this question in the context of capitalist institutions. The relationship between monetary valuation and preference formation is a starting point for further study."
-  },
+  "researchLead": { "en": "How do institutions build the capacity to act, and how does that change who holds power?", "zh": "制度如何形成行动能力？这种能力又怎样改变权力的分配？" },
+  "contactNote": { "en": "I welcome conversations about formal and historical political economy, state capacity, and archival research.", "zh": "欢迎就形式与历史政治经济学、国家能力和档案研究交流。" },
   "ongoingProjects": [
     {
       "id": "formal-theory",
-      "title": { "en": "Formal theory", "zh": "形式理论" },
-      "titleStatus": { "en": "Area label; paper title not yet determined", "zh": "领域标签；论文题目尚未确定" },
+      "title": { "en": "Expertise and government takeover", "zh": "专长与政府接管" },
+      "titleStatus": { "en": "Project heading", "zh": "项目标题" },
       "type": { "en": "PhD-level course paper", "zh": "课程论文" },
       "period": "Fall 2026",
-      "status": { "en": "Planned; not yet started", "zh": "计划中；尚未开始" },
-      "topic": null,
+      "status": { "en": "Model development", "zh": "模型推导中" },
+      "topic": { "en": "Knowledge transfer and bargaining during government takeover", "zh": "政府接管中的知识交接与议价" },
       "mentor": null,
       "abstract": null,
       "publicationStatus": { "en": "Not a publication", "zh": "不是已发表成果" },
-      "availability": { "en": "Coming soon; paper not yet started and no abstract or manuscript available.", "zh": "即将更新；论文尚未开始，暂无摘要或手稿。" },
+      "availability": { "en": "Project summary. The manuscript is in development.", "zh": "本站提供项目简介，论文仍在撰写中。" },
       "courseCode": "POLSCI 232B",
       "courseTitle": "Formal Models of Political Science",
-      "description": { "en": "A planned PhD-level course paper in formal theory. The topic and mentor have not yet been determined.", "zh": "计划中的 PhD-level 课程论文，方向为形式理论。题目与指导教师尚未确定。" },
-      "area": { "en": "Formal theory", "zh": "形式理论" }
+      "description": { "en": "What makes an intermediary willing to pass on expertise that could make them replaceable?", "zh": "如果传授专长可能让自己被取代，中间人为什么还愿意教？" },
+      "area": { "en": "Formal political economy", "zh": "形式政治经济学" },
+      "progress": { "en": "I have developed a model of a single handover and used Lean to check when a mutually beneficial agreement exists in a worked example. I am comparing explanations based on how expertise is valued and on the costs of transferring it.", "zh": "我构建了一个单次交接模型，并用 Lean 核查了一个具体例子中互利协议的存在条件。目前在比较两类解释：人们如何评价专长，以及知识交接本身的成本。" }
     },
     {
       "id": "capitalism-institutions",
-      "title": { "en": "Economic institutions of capitalism", "zh": "资本主义的经济制度" },
-      "titleStatus": { "en": "Area label; paper title not yet determined", "zh": "领域标签；论文题目尚未确定" },
+      "title": { "en": "From tax farming to direct administration in colonial Java", "zh": "殖民地爪哇的鸦片包税与官营" },
+      "titleStatus": { "en": "Project heading", "zh": "项目标题" },
       "type": { "en": "PhD-level course paper", "zh": "课程论文" },
       "period": "Fall 2026",
-      "status": { "en": "Planned; not yet started", "zh": "计划中；尚未开始" },
-      "topic": null,
+      "status": { "en": "Archival research and data design", "zh": "档案整理与数据设计中" },
+      "topic": { "en": "The transition from opium tax farming to direct administration in colonial Java, c. 1870–1913", "zh": "约 1870 至 1913 年殖民地爪哇的鸦片包税改官营" },
       "mentor": null,
       "abstract": null,
       "publicationStatus": { "en": "Not a publication", "zh": "不是已发表成果" },
-      "availability": { "en": "Coming soon; paper not yet started and no abstract or manuscript available.", "zh": "即将更新；论文尚未开始，暂无摘要或手稿。" },
+      "availability": { "en": "Project summary. Source collection and analysis are in progress.", "zh": "本站提供项目简介，材料收集和分析正在进行。" },
       "courseCode": "PHDBA 279PD",
       "courseTitle": "The Economic Institutions of Capitalism in Historical Perspective",
-      "description": { "en": "A planned PhD-level course paper on the economic institutions of capitalism. The topic and mentor have not yet been determined.", "zh": "计划中的 PhD-level 课程论文，主题为资本主义的经济制度。题目与指导教师尚未确定。" },
-      "area": { "en": "Institutions of capitalism", "zh": "资本主义的制度" }
+      "description": { "en": "Why did the colonial government take over opium revenue collection from tax farmers in Java?", "zh": "爪哇殖民政府为什么把鸦片征收从包税人手里收回？" },
+      "area": { "en": "Historical political economy", "zh": "历史政治经济学" },
+      "progress": { "en": "I am assembling auction and revenue evidence to compare two explanations: weakening competition in tax-farm auctions and the government’s growing ability to take over enforcement. The comparison uses evidence from before and after the transition.", "zh": "我在整理包税拍卖和财政记录，希望用改制前后的证据区分两种解释：包税拍卖的竞争减弱，或政府逐渐具备了接手执法的能力。" }
     }
   ],
   "training": {
-    "summary": { "en": "My coursework includes quantitative microeconomics, probability, and mathematics, alongside political economy, world history, and Chinese literary history. This fall, I am taking courses in formal models of political science and the economic institutions of capitalism, with course papers planned in both.", "zh": "已修课程覆盖定量微观经济学、概率、多元微积分、离散数学，以及古典政治经济学、世界史和中国文学史。当前课程还包括计量经济学与分析导论。" },
+    "summary": { "en": "My coursework combines formal political science and the history of economic institutions with quantitative microeconomics, probability, econometrics, and real analysis.", "zh": "我的课程涵盖形式政治学、经济制度史、定量微观经济学、概率论、计量经济学与实分析。" },
     "completed": [
       {
         "code": "ECON 101A",
@@ -138,19 +133,19 @@
   },
   "questions": [
     {
-      "title": { "en": "Productive capacity", "zh": "生产能力" },
-      "question": { "en": "How do institutions combine individual skills and resources into capacities that persist beyond particular people?", "zh": "制度如何把个人的技能与资源组织成可延续的共同能力？" },
-      "context": "Organization · Institutional change"
+      "title": { "en": "Knowledge and bargaining", "zh": "知识与议价" },
+      "question": { "en": "What makes someone willing to teach a government that could use the knowledge to replace them?", "zh": "如果传授专长可能让政府取代自己，中间人为什么还愿意教？" },
+      "context": "Delegation · Expertise · Bargaining"
     },
     {
-      "title": { "en": "Interpretive capacity", "zh": "解释能力" },
-      "question": { "en": "How do institutions shape what people can observe and how they attribute the results of collective work?", "zh": "制度如何影响人们能观察到什么，以及如何归因共同工作的成果？" },
-      "context": "Information · Attribution · Beliefs"
+      "title": { "en": "Direct administration", "zh": "直接管理" },
+      "question": { "en": "What evidence can distinguish a government’s newfound ability to take over from problems with the way it outsourced the work?", "zh": "怎样区分政府已经有了接手能力，还是原有外包方式出了问题？" },
+      "context": "State capacity · Historical evidence"
     },
     {
-      "title": { "en": "Institutional alternatives", "zh": "制度替代方案" },
-      "question": { "en": "How do people judge whether an incumbent is replaceable when they cannot observe the outcome under an alternative arrangement?", "zh": "当替代安排的结果无法直接观察，人们如何判断现任是否可替代？" },
-      "context": "Counterfactuals · Formal theory"
+      "title": { "en": "Historical inference", "zh": "历史推断" },
+      "question": { "en": "When different political mechanisms can produce the same outcome, what traces in the records could tell them apart?", "zh": "如果不同的政治机制会产生同样的结果，档案中哪些线索能把它们区分开？" },
+      "context": "Political mechanisms · Archival evidence"
     }
   ],
   "projects": [
@@ -212,7 +207,7 @@
       "endDate": null,
       "period": "June 2026 – present",
       "url": "https://datong.studentorg.berkeley.edu/home",
-      "detail": { "en": "Previously a member, September 2025 – June 2026.", "zh": "此前为成员（2025 年 9 月 – 2026 年 6 月）。" },
+      "detail": { "en": "I help organize talks and discussions on Chinese studies at Berkeley.", "zh": "在伯克利组织中国研究相关的讲座与讨论。" },
       "showOnLeadership": true
     },
     {
@@ -222,7 +217,7 @@
       "endDate": null,
       "period": "March 2026 – present",
       "url": "https://pesaberkeley.weebly.com/bpej-board.html",
-      "detail": { "en": "Review of undergraduate research submissions and their argumentation, evidence, and methods.", "zh": "审阅本科生研究投稿的论证、证据与方法。" },
+      "detail": { "en": "I led the development of the journal’s peer-review standards, review undergraduate research manuscripts, and help build its publishing infrastructure.", "zh": "我牵头制定期刊的同行评审标准，审阅本科研究稿件，并参与完善期刊的出版基础设施。" },
       "showOnLeadership": true
     },
     {
@@ -232,8 +227,46 @@
       "endDate": "2026-06",
       "period": "August 2025 – June 2026",
       "url": "https://buj.studentorg.berkeley.edu/",
-      "detail": { "en": "Peer review and substantive editing of undergraduate research.", "zh": "对本科生研究进行同行评审与实质性编辑。" },
-      "showOnLeadership": false
+      "detail": { "en": "Peer review and substantive editing of undergraduate research.", "zh": "参与本科研究稿件的同行评审与实质性编辑。" },
+      "showOnLeadership": true
+    }
+  ],
+  "researchSoftware": [
+    {
+      "id": "digesta",
+      "title": { "en": "Digesta", "zh": "Digesta" },
+      "type": { "en": "Research software prototype", "zh": "研究软件原型" },
+      "status": { "en": "Prototype in development", "zh": "原型开发中" },
+      "description": { "en": "A research prototype that combines formal models, replayable simulations, and archival evidence to study political mechanisms.", "zh": "把形式模型、可重放的模拟和档案证据放在一起，用来研究政治机制。" },
+      "progress": { "en": "A synthetic example inspired by Britain’s 1711 public debt conversion compares mechanisms that generate the same offer and asks what records could distinguish them. Whether surviving records support that comparison remains open.", "zh": "以英国 1711 年公共债务转换为背景，构造了一个模拟例子：不同机制可以产生相同报价，什么记录能区分它们？现存档案是否足以支持这种比较，仍待检验。" }
+    }
+  ],
+  "archivalWork": [
+    {
+      "id": "chee-kung-tong",
+      "title": { "en": "Chee Kung Tong Archive", "zh": "致公堂档案" },
+      "status": { "en": "Public research catalog", "zh": "公开检索目录" },
+      "description": { "en": "I built an independent research catalog for the Chee Kung Tong collection held by UC Berkeley’s C. V. Starr East Asian Library. It provides searchable records, selected cross-references to the library’s digital collections, and a map and timeline for exploring places recorded in the catalog.", "zh": "我以加州大学伯克利分校东亚图书馆所藏的致公堂档案为基础，制作了一个独立研究目录。读者可以检索档案记录，对照图书馆的部分数字馆藏，并用地图和时间轴查看目录中的地点。" },
+      "links": [
+        {
+          "label": { "en": "Search the catalog", "zh": "检索目录" },
+          "url": { "en": "https://bear1271.github.io/site-chee-kung-tong/?lang=en", "zh": "https://bear1271.github.io/site-chee-kung-tong/?lang=hans" }
+        },
+        {
+          "label": { "en": "GitHub", "zh": "GitHub" },
+          "url": "https://github.com/bear1271/site-chee-kung-tong"
+        },
+        {
+          "label": { "en": "UC Berkeley Library collection", "zh": "伯克利图书馆馆藏" },
+          "url": "https://digicoll.lib.berkeley.edu/search?cc=Tong+Archive&ln=en"
+        }
+      ]
+    },
+    {
+      "id": "british-india-honours",
+      "title": { "en": "Imperial honours in British India", "zh": "英属印度的帝国荣誉" },
+      "status": { "en": "Source collection and verification", "zh": "资料收集与核查中" },
+      "description": { "en": "I am compiling records of selected imperial honours awarded in British India between 1900 and 1935. Entries are being checked against the original gazette pages, and coverage is still being established.", "zh": "我在整理 1900 至 1935 年间英属印度几类帝国荣誉的授予记录，逐项对照公报原页核查，并确认资料的覆盖范围。" }
     }
   ]
 }
